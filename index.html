@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aytən Academy | Riyaziyyatı Sevərək Öyrən</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+
+<!-- LOADING SCREEN -->
+
+<div id="loader">
+
+    <div class="spinner"></div>
+
+</div>
+
+
+<!-- SCROLL PROGRESS BAR -->
+
+<div id="progress-bar"></div>
+
+
+
+<!-- NAVBAR -->
+
+<header>
+
+    <div class="logo">
+
+        ∑ Aytən Academy
+
+    </div>
+
+
+    <nav id="nav-links">
+
+        <a href="#hero">Ana Səhifə</a>
+
+        <a href="#about">Haqqımda</a>
+
+        <a href="#stats">Nəticələr</a>
+
+        <a href="#courses">Dərslər</a>
+
+        <a href="#reviews">Rəylər</a>
+
+        <a href="#contact">Əlaqə</a>
+
+    </nav>
+
+
+    <!-- MOBILE MENU -->
+
+    <div id="menu-button">
+
+        ☰
+
+    </div>
+
+</header>
+
+
+
+
+
+<!-- HERO SECTION -->
+
+<section id="hero">
+
+
+    <!-- FLOATING SYMBOLS -->
+
+    <div class="math-symbol symbol1">π</div>
+
+    <div class="math-symbol symbol2">∑</div>
+
+    <div class="math-symbol symbol3">√</div>
+
+    <div class="math-symbol symbol4">Δ</div>
+
+
+
+
+    <div class="hero-content">
+
+
+        <h1 id="typing-text"></h1>
+
+
+        <p>
+
+            Abituriyent, buraxılış və məktəblilər üçün professional hazırlıq.
+
+        </p>
+
+
+
+        <div class="hero-buttons">
+
+            <button onclick="openBooking()">
+
+                Dərsə Başla
+
+            </button>
+
+
+
+            <button onclick="openInstagram()">
+
+                Instagram Səhifəsi
+
+            </button>
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+
+<!-- ABOUT SECTION -->
+
+<section id="about" class="hidden">
+
+
+    <div class="glass-card">
+
+
+        <h2>
+
+            Mən Kiməm?
+
+        </h2>
+
+
+        <p>
+
+            Mən Aytən Həsənova olaraq riyaziyyatı sadə, anlaşıqlı və effektiv şəkildə izah edərək şagirdlərimin güclü nəticələr əldə etməsinə dəstək oluram. 4–9-cu siniflər üçün məktəb proqramına uyğun təkmilləşdirmə, buraxılış imtahanına hazırlıq və əlavə məşğələlər keçirəm. Dərslər onlayn, əyani və fərdi formatda təşkil olunur ki, hər kəs özünə uyğun şəkildə inkişaf edə bilsin. Münasib qiymət və yüksək keyfiyyət prinsipi ilə birlikdə öyrənir, inkişaf edir və uğura doğru addımlayırıq.
+           
+            
+
+        </p>
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- STATS SECTION -->
+
+<section id="stats" class="hidden">
+
+
+    <div class="stat-box">
+
+        <h2 id="student-counter">0</h2>
+
+        <p>Şagird</p>
+
+    </div>
+
+
+
+    <div class="stat-box">
+
+        <h2 id="success-counter">0</h2>
+
+        <p>Uğur Faizi</p>
+
+    </div>
+
+
+
+    <div class="stat-box">
+
+        <h2 id="experience-counter">0</h2>
+
+        <p>Fərdi Yanaşma</p>
+
+    </div>
+
+
+</section>
+
+
+  
+
+    
+
+  
+
+
+
+
+
+<!-- COURSES -->
+
+<section id="courses" class="hidden">
+
+
+    <h2>
+
+        Dərs Paketləri
+
+    </h2>
+
+
+
+    <div class="course-container">
+
+
+        <div class="course-card">
+
+            <h3>
+
+                📘 Abituriyent Hazırlığı
+
+            </h3>
+
+
+            <p>
+
+                Ali məktəblərə qəbul üçün tam proqram.
+
+            </p>
+
+        </div>
+
+
+
+
+
+        <div class="course-card">
+
+            <h3>
+
+                📗 Buraxılış İmtahanı
+
+            </h3>
+
+
+            <p>
+
+                Məktəb proqramına uyğun sistemli hazırlıq.
+
+            </p>
+
+        </div>
+
+
+
+
+
+
+        <div class="course-card">
+
+            <h3>
+
+                💻 Onlayn Dərslər
+
+            </h3>
+
+
+            <p>
+
+                Evdən çıxmadan effektiv dərs prosesi.
+
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- REVIEWS -->
+
+<section id="reviews" class="hidden">
+
+
+    <h2>
+
+        Şagirdlərin Rəyləri
+
+    </h2>
+
+
+
+    <div id="review-slider">
+
+
+        <p id="review-text">
+
+            “İzah üsulu çox sadə və aydındır.”
+
+        </p>
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- CONTACT -->
+
+<section id="contact" class="hidden">
+
+
+    <h2>
+
+        Əlaqə
+
+    </h2>
+
+
+
+    <div class="contact-buttons">
+
+
+
+        <button onclick="openInstagram()">
+
+            Instagram
+
+        </button>
+
+
+
+        <button onclick="openBooking()">
+
+            Qeydiyyat
+
+        </button>
+
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- BOOKING POPUP -->
+
+<div id="booking-modal">
+
+
+    <div class="modal-content">
+
+
+        <span id="close-modal">
+
+            ×
+
+        </span>
+
+
+        <h2>
+
+            
+
+        </h2>
+
+
+
+       <div class="register-box">
+
+    <h2>Dərsə Qeydiyyat</h2>
+
+    <input id="studentName" type="text" placeholder="Adınız">
+
+    <input id="studentPhone" type="text" placeholder="Telefon Nömrəsi">
+
+    <button id="registerBtn">
+        Göndər
+    </button>
+
+</div>
+
+
+    </div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    © 2026 Aytən Academy | Bütün hüquqlar qorunur.
+
+</footer>
+
+
+
+
+
+<!-- JAVASCRIPT -->
+
+<script type="module" src="firebase.js"></script>
+<script src="script.js"></script>
+</body>
+
+
+</html>
+<script type="module" src="firebase.js"></script>
+<script src="script.js"></script>
